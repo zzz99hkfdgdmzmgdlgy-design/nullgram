@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- null gram: the stickers icon of the input as on iOS, a round sticker with its top right edge peeled; the frame of the Lottie icons -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="84"
+    android:viewportHeight="84">
+    <path
+        android:pathData="M33.72,11.09 A32,32 0 1,0 72.91,50.28 A32,32 0 0,1 33.72,11.09 A44,44 0 0,1 72.91,50.28"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

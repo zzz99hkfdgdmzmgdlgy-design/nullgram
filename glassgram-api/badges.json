@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "badges": {
+    "glassgram": {
+      "icon": "arrow",
+      "text": {
+        "en": "Official null gram source. Plugins from it are verified and safe to use.",
+        "ru": "Официальный источник null gram. Плагины отсюда проверены и безопасны."
+      }
+    },
+    "developer": {
+      "icon": "code",
+      "text": {
+        "en": "null gram developer.",
+        "ru": "Разработчик null gram."
+      }
+    },
+    "tester": {
+      "icon": "tester",
+      "text": {
+        "en": "null gram tester. Helps improve the project by testing new features and reporting bugs.",
+        "ru": "Тестировщик null gram. Помогает развивать проект, проверяя новые функции и находя ошибки."
+      }
+    },
+    "partner": {
+      "icon": "star",
+      "text": {
+        "en": "null gram partner.",
+        "ru": "Партнёр null gram."
+      }
+    },
+    "family": {
+      "icon": "heart",
+      "text": {
+        "en": "Family of the null gram owner.",
+        "ru": "Семья владельца null gram."
+      }
+    },
+    "owner": {
+      "icon": "crown",
+      "text": {
+        "en": "Owner and developer of null gram.",
+        "ru": "Владелец и по совместительству разработчик проекта null gram."
+      }
+    },
+    "supporter": {
+      "icon": "supporter",
+      "donate_bot": "glassGramBot",
+      "text": {
+        "en": "Supported null gram development.",
+        "ru": "Поддержал разработку null gram."
+      }
+    },
+    "critic": {
+      "icon": "bolt",
+      "text": {
+        "en": "Armchair critic.",
+        "ru": "Диванный критик."
+      }
+    },
+    "peter": {
+      "icon": "peter",
+      "text": {
+        "en": "Approved by Peter Griffin.",
+        "ru": "Питер Гриффин одобряет."
+      }
+    }
+  },
+  "peers": {
+    "7262597406": "owner",
+    "7091172883": {
+      "badge": "developer",
+      "text": "Техническая поддержка null gram."
+    },
+    "8037199101": "tester",
+    "6188761199": {
+      "badge": "developer",
+      "text": {
+        "en": "The owner's golden brother and one of the developers of @glassGramBot.",
+        "ru": "Золотой брат владельца и один из кодеров @glassGramBot."
+      }
+    },
+    "5592534323": {
+      "badge": "family",
+      "text": {
+        "ru": "Любимая девушка владельца null gram. Главная муза проекта ❤️",
+        "en": "The beloved girlfriend of null gram's owner and the project's muse ❤️"
+      }
+    },
+    "8913562687": {
+      "badge": "glassgram",
+      "text": {
+        "en": "The official null gram bot.",
+        "ru": "Официальный бот null gram."
+      }
+    },
+    "-1004295995842": {
+      "badge": "glassgram",
+      "text": {
+        "en": "The official null gram releases channel: new versions and APKs.",
+        "ru": "Официальный канал релизов null gram: новые версии и APK."
+      }
+    },
+    "8151863572": {
+      "badge": "critic",
+      "text": "Пидорас"
+    },
+    "6090475162": {
+      "badge": "peter",
+      "text": "босс"
+    },
+    "8048923927": {
+      "badge": "glassgram",
+      "text": "Официальный бот шпион от null gram."
+    },
+    "8549953763": "owner",
+    "7830477778": {
+      "badge": "critic",
+      "text": "卐"
+    },
+    "-1002351330219": {
+      "badge": "family",
+      "text": "Тгк кисы владельца null gram."
+    },
+    "7211229842": {
+      "badge": "developer",
+      "text": "далбаеб владелец"
+    },
+    "7182003636": "family",
+    "8792391778": {
+      "badge": "family",
+      "text": "Кико пико"
+    },
+    "-1003306363917": {
+      "badge": "partner",
+      "text": "Сообщество азиатов глиномесов"
+    },
+    "8447502527": {
+      "badge": "glassgram",
+      "text": "далбаеб"
+    },
+    "6784974513": {
+      "badge": "family",
+      "text": "Орхидейка"
+    },
+    "5895515451": {
+      "badge": "critic",
+      "text": "Бля... Почему бы и нет ?"
+    }
+  },
+  "usernames": {
+    "glassgramdev": {
+      "badge": "glassgram",
+      "text": {
+        "en": "The official null gram channel: updates, builds and plugins.",
+        "ru": "Официальный канал null gram: обновления, сборки и плагины."
+      }
+    },
+    "glassgrambot": {
+      "badge": "glassgram",
+      "text": {
+        "en": "The official null gram bot.",
+        "ru": "Официальный бот null gram."
+      }
+    },
+    "glassgramreleases": {
+      "badge": "glassgram",
+      "text": {
+        "en": "The official null gram releases channel: new versions and APKs.",
+        "ru": "Официальный канал релизов null gram: новые версии и APK."
+      }
+    },
+    "vanguardvpn_robot": {
+      "badge": "glassgram",
+      "text": "Официальный VPN от null gram."
+    }
+  },
+  "perks": {
+    "7262597406": [
+      "garland",
+      "winter_profile"
+    ],
+    "6188761199": [
+      "garland",
+      "winter_profile"
+    ]
+  },
+  "profile_gifts": {
+    "7262597406": [
+      {
+        "id": "astralshard-773",
+        "slug": "AstralShard-773",
+        "title": "",
+        "pinned": true,
+        "position": 0
+      },
+      {
+        "id": "lightsword-105233",
+        "slug": "LightSword-105233",
+        "title": "",
+        "pinned": true,
+        "position": 1
+      },
+      {
+        "id": "diamondring-28344",
+        "slug": "DiamondRing-28344",
+        "title": "",
+        "pinned": true,
+        "position": 2
+      },
+      {
+        "id": "scaredcat-14249",
+        "slug": "ScaredCat-14249",
+        "title": "",
+        "pinned": false,
+        "position": 3
+      },
+      {
+        "id": "durovscap-3478",
+        "slug": "DurovsCap-3478",
+        "title": "",
+        "pinned": false,
+        "position": 4
+      }
+    ],
+    "6188761199": [
+      {
+        "id": "durovscap-3478",
+        "slug": "DurovsCap-3478",
+        "title": "",
+        "pinned": false,
+        "position": 0
+      },
+      {
+        "id": "lightsword-105233",
+        "slug": "LightSword-105233",
+        "title": "",
+        "pinned": false,
+        "position": 1,
+        "background": true
+      },
+      {
+        "id": "plushpepe-1692",
+        "slug": "PlushPepe-1692",
+        "title": "",
+        "pinned": false,
+        "position": 2
+      },
+      {
+        "id": "astralshard-773",
+        "slug": "AstralShard-773",
+        "title": "",
+        "pinned": false,
+        "position": 3
+      }
+    ],
+    "8037199101": [
+      {
+        "id": "tester_duck",
+        "pinned": true,
+        "position": 0
+      },
+      {
+        "id": "algorithmcup-41",
+        "slug": "AlgorithmCup-41",
+        "title": "",
+        "pinned": true,
+        "position": 1
+      },
+      {
+        "id": "lightsword-48781",
+        "slug": "LightSword-48781",
+        "title": "",
+        "pinned": true,
+        "position": 2
+      },
+      {
+        "id": "iongem-3794",
+        "slug": "IonGem-3794",
+        "title": "",
+        "pinned": false,
+        "position": 3
+      },
+      {
+        "id": "mythmask-24835",
+        "slug": "MythMask-24835",
+        "title": "",
+        "pinned": false,
+        "position": 4
+      },
+      {
+        "id": "khabibspapakha-7332",
+        "slug": "KhabibsPapakha-7332",
+        "title": "",
+        "pinned": false,
+        "position": 5
+      },
+      {
+        "id": "mythmask-152379",
+        "slug": "MythMask-152379",
+        "title": "",
+        "pinned": false,
+        "position": 6
+      }
+    ],
+    "1197695158": [
+      {
+        "id": "plushpepe-2133",
+        "slug": "PlushPepe-2133",
+        "title": "",
+        "pinned": true,
+        "position": 0,
+        "background": true
+      }
+    ],
+    "5895515451": [
+      {
+        "id": "hoarsehorse-9980",
+        "slug": "HoarseHorse-9980",
+        "title": "",
+        "pinned": true,
+        "position": 0
+      }
+    ],
+    "7091172883": [
+      {
+        "id": "nekohelmet-601",
+        "slug": "NekoHelmet-601",
+        "title": "",
+        "pinned": true,
+        "position": 0
+      },
+      {
+        "id": "resistancedog-6841",
+        "slug": "ResistanceDog-6841",
+        "title": "",
+        "pinned": true,
+        "position": 1
+      },
+      {
+        "id": "vintagecigar-5447",
+        "slug": "VintageCigar-5447",
+        "title": "",
+        "pinned": true,
+        "position": 2
+      },
+      {
+        "id": "flyingbroom-12489",
+        "slug": "FlyingBroom-12489",
+        "title": "",
+        "pinned": false,
+        "position": 3
+      },
+      {
+        "id": "lowrider-22203",
+        "slug": "LowRider-22203",
+        "title": "",
+        "pinned": false,
+        "position": 4
+      },
+      {
+        "id": "artisanbrick-3250",
+        "slug": "ArtisanBrick-3250",
+        "title": "",
+        "pinned": false,
+        "position": 5
+      }
+    ],
+    "7830477778": [
+      {
+        "id": "astralshard-3499",
+        "slug": "AstralShard-3499",
+        "title": "",
+        "pinned": true,
+        "position": 0
+      }
+    ]
+  },
+  "username_bubbles": {
+    "6188761199": {
+      "enabled": true,
+      "colors": {
+        "47d590229b6815d2": "#AE14FF",
+        "f55d9f7a0f13fd60": "#E20ED1",
+        "cb8c1178b6111724": "#FF0000"
+      },
+      "revision": 24
+    }
+  }
+}

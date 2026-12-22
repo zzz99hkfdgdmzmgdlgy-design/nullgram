@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="GlassgramConversationStats">Conversation stats</string>
+    <string name="GlassgramConversationLoading">Reading chat history on this device…</string>
+    <string name="GlassgramConversationError">Couldn’t load conversation stats. Reopen this screen to try again.</string>
+    <string name="GlassgramConversationEmpty">There are no cached messages from personal chats.</string>
+    <string name="GlassgramConversationCoverage">All available personal chat history on this device. Oldest message counted: %s. The history may be incomplete.</string>
+    <string name="GlassgramConversationMessages">Messages</string>
+    <string name="GlassgramConversationReplies">Reply pace</string>
+    <string name="GlassgramConversationStarts">Who starts conversations</string>
+    <string name="GlassgramConversationUnanswered">Questions without a quick reply</string>
+    <string name="GlassgramConversationActivity">Most active hour</string>
+    <string name="GlassgramConversationSummary">Your conversations at a glance</string>
+    <string name="GlassgramConversationNoOutgoing">No sent messages in the available history.</string>
+    <string name="GlassgramConversationPeak">You sent the most messages from %1$s to %2$s.</string>
+    <string name="GlassgramConversationSummaryYou">After long pauses, you usually write first.</string>
+    <string name="GlassgramConversationSummaryOthers">After long pauses, others usually write to you first.</string>
+    <string name="GlassgramConversationSummaryEqual">After long pauses, you and others write first equally often.</string>
+    <string name="GlassgramConversationSummaryNoStarts">There isn’t enough history to tell who starts conversations after a long pause.</string>
+    <string name="GlassgramConversationNotEnough">too few replies</string>
+    <string name="GlassgramConversationUnderMinute">less than a minute</string>
+    <string name="GlassgramConversationMinutes">%d min</string>
+    <string name="GlassgramConversationPage">Page %1$d of %2$d. %3$s</string>
+    <string name="GlassgramConversationSent">Sent</string>
+    <string name="GlassgramConversationReceived">Received</string>
+    <string name="GlassgramConversationYou">You</string>
+    <string name="GlassgramConversationOthers">Others</string>
+    <string name="GlassgramConversationYourQuestions">Your questions</string>
+    <string name="GlassgramConversationTheirQuestions">Their questions</string>
+    <string name="GlassgramConversationChatTotal">Personal chats: %s</string>
+    <string name="GlassgramConversationReplyNote">Median reply time within a conversation.</string>
+    <string name="GlassgramConversationStartNote">A new conversation starts after at least 8 hours of silence.</string>
+    <string name="GlassgramConversationQuestionNote">Messages with a question mark that went 24 hours without a reply.</string>
+    <string name="GlassgramConversationShare">Share</string>
+    <string name="GlassgramConversationSharePreparing">Preparing images…</string>
+    <string name="GlassgramConversationShareError">Could not prepare the images. Please try again.</string>
+</resources>
