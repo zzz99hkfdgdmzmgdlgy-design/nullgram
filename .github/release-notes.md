@@ -1,4 +1,4 @@
-## null gram 1.20.3 (Android 10)
+## null gram 1.20.4 (Android 10)
 
 Android 10 compatible build of **null gram**, based on Telegram 13.4.0. This is a separate build for devices that cannot install the Android 12+ build (null gram 1.21.0).
 
@@ -15,6 +15,7 @@ Android 10 compatible build of **null gram**, based on Telegram 13.4.0. This is 
 - Rebranded the app to **null gram** (visible branding, launcher icons, splash screen and store icon)
 - Replaced the launcher, notification and badge artwork with the new silver paper-plane logo
 - Disabled all in-app update checks, update UI and update prompts
+- Added a **Winter Look** switch (Settings → null gram Preferences → Appearance → Animations) that turns off snow, garlands, New Year decorations, the header countdown and the winter icon offer; turning it off restores the previous app icon
 - Kept the package ID `com.glassgram.messenger` and all existing functionality and layout unchanged
 
 ### Notes

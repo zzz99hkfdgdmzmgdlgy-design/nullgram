@@ -11653,6 +11653,8 @@
     <string name="GlassgramFontRestartNow">Restart</string>
     <string name="GlassgramFontRestartLater">Later</string>
     <string name="GlassgramAnimations">Animations</string>
+    <string name="GlassgramWinterLook">Winter Look</string>
+    <string name="GlassgramWinterLookInfo">Snow, garlands, New Year decorations and the winter icon offer. When off, the winter look is hidden and the app icon goes back to the previous one.</string>
     <string name="GlassgramIosTransitions">iOS-style Animations</string>
     <string name="GlassgramIosTransitionsInfo">Screens slide in from the right over the previous one, menus and sheets come out on a spring, tabs switch with a quick fade, sent messages fly out of the field and new ones spring into the chat, like on iPhone.</string>
     <string name="GlassgramFrameStats">Frame counter</string>

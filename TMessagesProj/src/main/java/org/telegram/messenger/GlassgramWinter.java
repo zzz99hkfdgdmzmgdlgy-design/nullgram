@@ -170,8 +170,8 @@ public final class GlassgramWinter {
         final long uptime = SystemClock.uptimeMillis();
         if (uptime - cachedAt > 1000 || cachedAt == 0) {
             cachedAt = uptime;
-            // in its days only, unless the team turned it off on all phones
-            cachedSeason = GlassgramConfig.holidayDecor && isSeasonNow();
+            // in its days only, unless the user or the team turned it off
+            cachedSeason = GlassgramConfig.holidayDecor && GlassgramConfig.winterLook && isSeasonNow();
         }
         return cachedSeason;
     }
@@ -196,7 +196,7 @@ public final class GlassgramWinter {
 
     /** How long until the winter comes, ms, while the header counts down to it; -1 when it doesn't. */
     public static long countdownLeft() {
-        if (!GlassgramConfig.holidayDecor) {
+        if (!GlassgramConfig.holidayDecor || !GlassgramConfig.winterLook) {
             return -1;
         }
         final long left = winterStart() - now();
@@ -238,7 +238,7 @@ public final class GlassgramWinter {
 
     /** Whether the New Year's confetti and greeting are due now (once a year, and the look allowed). */
     public static boolean isGreetingDue() {
-        return GlassgramConfig.holidayDecor && greetingYear() != 0;
+        return GlassgramConfig.holidayDecor && GlassgramConfig.winterLook && greetingYear() != 0;
     }
 
     /** The year the greeting is for: the coming one in a test build. */

@@ -227,6 +227,7 @@ public class GlassgramSettingsActivity extends GlassgramPreferencesFragment {
     private static final int ID_MUSIC_PLAYER = 182;
     private static final int ID_HIDE_HEADER_COUNTDOWN = 183;
     private static final int ID_CONVERSATION_STATS = 184;
+    private static final int ID_WINTER_LOOK = 185;
     private static final int ID_INLINE_CARD = 500;
     private static final int ID_INLINE_EXAMPLES = 510;
     private static final int ID_MENU_ITEM = 300;
@@ -719,6 +720,8 @@ public class GlassgramSettingsActivity extends GlassgramPreferencesFragment {
         items.add(UItem.asCheck(ID_MUSIC_PLAYER, getString(R.string.GlassgramMusicPlayerSetting)).setChecked(GlassgramConfig.musicPlayer));
         items.add(UItem.asShadow(getString(R.string.GlassgramMusicPlayerSettingInfo)));
         items.add(GlassgramSettingsCells.Header.main(getString(R.string.GlassgramAnimations)));
+        items.add(UItem.asCheck(ID_WINTER_LOOK, getString(R.string.GlassgramWinterLook)).setChecked(GlassgramConfig.winterLook));
+        items.add(UItem.asShadow(getString(R.string.GlassgramWinterLookInfo)));
         items.add(UItem.asCheck(ID_IOS_TRANSITIONS, getString(R.string.GlassgramIosTransitions)).setChecked(GlassgramConfig.iosTransitions));
         items.add(UItem.asShadow(getString(R.string.GlassgramIosTransitionsInfo)));
         if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) {
@@ -1146,6 +1149,14 @@ public class GlassgramSettingsActivity extends GlassgramPreferencesFragment {
             case ID_GLASS_PANELS:
                 value = GlassgramConfig.glassPanels = !GlassgramConfig.glassPanels;
                 GlassgramConfig.putBoolean("glassPanels", value);
+                break;
+            case ID_WINTER_LOOK:
+                value = GlassgramConfig.winterLook = !GlassgramConfig.winterLook;
+                GlassgramConfig.putBoolean("winterLook", value);
+                if (!value && org.telegram.ui.GlassgramWinterUi.isWinterIcon()) {
+                    org.telegram.ui.GlassgramWinterUi.setWinterIcon(false);
+                }
+                org.telegram.messenger.GlassgramWinter.onChanged();
                 break;
             case ID_HIDE_HEADER_COUNTDOWN:
                 value = GlassgramConfig.hideHeaderCountdown = !GlassgramConfig.hideHeaderCountdown;
