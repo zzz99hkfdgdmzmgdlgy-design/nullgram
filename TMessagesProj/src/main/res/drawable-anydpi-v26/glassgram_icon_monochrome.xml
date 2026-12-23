@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- null gram launcher icon: monochrome paper plane for themed icons (Android 13+). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M78.63,35.71 L78.30,35.58 L78.24,35.18 L78.04,35.25 L77.85,35.12 L77.52,35.25 L77.13,35.05 L76.02,35.05 L67.20,38.06 L43.22,45.77 L30.09,50.15 L27.54,51.13 L26.30,51.84 L25.77,52.37 L25.38,53.02 L25.32,54.13 L25.45,54.52 L26.17,55.24 L27.02,55.63 L37.40,58.38 L38.84,58.64 L39.23,60.14 L43.35,72.82 L43.74,73.67 L44.00,73.99 L44.59,74.38 L45.25,74.45 L46.29,73.99 L53.87,67.46 L54.13,67.46 L65.30,75.04 L66.41,75.43 L67.33,75.36 L68.05,74.97 L68.37,74.65 L68.83,73.86 L74.97,51.52 L78.37,39.56 L78.57,39.36 Z"
+        android:fillColor="#FFFFFFFF" />
+</vector>

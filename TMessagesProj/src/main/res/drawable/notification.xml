@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- null gram notification icon: the paper plane, white on transparency for the status bar -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M20.48,5.77 L20.38,5.73 L20.35,5.60 L20.29,5.62 L20.23,5.58 L20.13,5.62 L20.00,5.56 L19.65,5.56 L16.84,6.52 L9.20,8.97 L5.02,10.37 L4.21,10.68 L3.81,10.91 L3.65,11.07 L3.52,11.28 L3.50,11.64 L3.54,11.76 L3.77,11.99 L4.04,12.11 L7.35,12.99 L7.81,13.07 L7.93,13.55 L9.24,17.59 L9.37,17.86 L9.45,17.96 L9.64,18.09 L9.85,18.11 L10.18,17.96 L12.59,15.88 L12.68,15.88 L16.23,18.29 L16.59,18.42 L16.88,18.40 L17.11,18.27 L17.21,18.17 L17.36,17.92 L19.31,10.80 L20.40,7.00 L20.46,6.93 Z"
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="0.7"
+        android:strokeLineJoin="round" />
+</vector>
