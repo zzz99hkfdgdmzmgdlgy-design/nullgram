@@ -353,16 +353,16 @@ jobs:
           path: ~/.ccache
           key: ccache-${{ env.ANDROID_NDK_VERSION }}-${{ github.run_id }}-${{ github.run_attempt }}
 
-      # Releases: glassgram-v<version>.apk; other builds: glassgram-<variant>-<commit>.apk
+      # Releases: nullgram-v<version>.apk; other builds: nullgram-<variant>-<commit>.apk
       - name: Rename APK
         env:
           RELEASE_TAG: ${{ steps.release.outputs.tag }}
         run: |
           mkdir -p dist
           if [ -n "$RELEASE_TAG" ]; then
-            base="glassgram-v${RELEASE_TAG#v}"
+            base="nullgram-v${RELEASE_TAG#v}"
           else
-            base="glassgram-${{ steps.task.outputs.variant }}-${GITHUB_SHA::7}"
+            base="nullgram-${{ steps.task.outputs.variant }}-${GITHUB_SHA::7}"
           fi
           if [ "${{ matrix.edition }}" = "rustore" ]; then
             base="${base}-rustore"
@@ -378,11 +378,37 @@ jobs:
           done
           ls -lh dist
 
+      - name: Verify APK
+        run: |
+          set -euo pipefail
+          BT="$ANDROID_HOME/build-tools/${ANDROID_BUILD_TOOLS_VERSION}"
+          for apk in dist/*.apk; do
+            {
+              echo "================================================================"
+              echo "APK: $apk"
+              echo "SIZE_BYTES: $(stat -c%s "$apk")"
+              echo "SHA256: $(sha256sum "$apk" | cut -d' ' -f1)"
+              echo "--- signature (apksigner) ---"
+              "$BT/apksigner" verify --verbose --print-certs "$apk"
+              echo "--- zipalign (4-byte, 16 KB page compatible) ---"
+              "$BT/zipalign" -c -P 16 -v 4 "$apk" | tail -n 3
+              echo "--- badging (aapt2) ---"
+              "$BT/aapt2" dump badging "$apk" | grep -E "^(package:|sdkVersion:|targetSdkVersion:|native-code:|application-label:|launchable-activity:|uses-feature:)" || true
+              echo "--- native libraries by ABI ---"
+              unzip -l "$apk" | awk '/ lib\// {print $4}' | sed -E 's#^lib/([^/]+)/.*#\1#' | sort | uniq -c
+              echo "--- native libraries ---"
+              unzip -l "$apk" | awk '/ lib\// {print $1, $4}' | sort -k2
+            } | tee -a "dist/verification-${{ matrix.edition }}.txt"
+          done
+          cat "dist/verification-${{ matrix.edition }}.txt" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: glassgram-${{ matrix.edition }}-${{ steps.task.outputs.variant }}-${{ github.sha }}
-          path: dist/*.apk
+          name: nullgram-${{ matrix.edition }}-${{ steps.task.outputs.variant }}-${{ github.sha }}
+          path: |
+            dist/*.apk
+            dist/verification-*.txt
           if-no-files-found: error
           retention-days: 14
 
@@ -401,7 +427,7 @@ jobs:
           gh release create latest dist/*.apk \
             --prerelease \
             --target "$GITHUB_SHA" \
-            --title "glassGram (latest master build)" \
+            --title "null gram (latest master build)" \
             --notes "Built from ${GITHUB_SHA::7}: $(git log -1 --format=%s)${NOTE}"
 
       # The RuStore edition gets its own pre-release with a stable link. It is never attached to
@@ -419,7 +445,7 @@ jobs:
           gh release create latest-rustore dist/*.apk \
             --prerelease \
             --target "$GITHUB_SHA" \
-            --title "glassGram for RuStore (latest master build)" \
+            --title "null gram for RuStore (latest master build)" \
             --notes "RuStore edition (no ghost mode, spy or in-app updates), built from ${GITHUB_SHA::7}: $(git log -1 --format=%s)${NOTE}"
 
       # Attach the rebuilt APK without replacing an existing release's custom title or notes.
@@ -435,6 +461,6 @@ jobs:
           else
             gh release create "$RELEASE_TAG" dist/*.apk \
               --target "$GITHUB_SHA" \
-              --title "glassGram $RELEASE_TAG" \
+              --title "null gram $RELEASE_TAG" \
               --notes-file .github/release-notes.md
           fi

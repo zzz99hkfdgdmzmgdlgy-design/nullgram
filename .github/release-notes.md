@@ -1,18 +1,21 @@
-## glassGram 1.21.0
+## null gram 1.21.0
 
-Обновили приложение до Telegram 13.4.6 и перевели стеклянный интерфейс на Glasmio.
+Production release of **null gram**, based on Telegram 13.4.6.
 
-### Оформление
+### Build
 
-- Обновили нижнюю панель, меню, диалоги и анимации переходов. В разделе «Настройки → glassGram → Оформление → Материал стекла» можно выбрать прозрачное, обычное или тонированное стекло, включить адаптивные цвета и уменьшить прозрачность.
-- Снег теперь можно отключить отдельно от гирлянд и других зимних украшений. Переключатель находится в разделе «Оформление → Анимации → Снег».
-- При предпросмотре чата снег больше не скапливается на скрытых кнопках. Перетягивание нижней панели и растягивание кнопок больше не сдвигают снежинки.
+- Full production build: `arm64-v8a` and `armeabi-v7a`
+- R8 (full mode) with resource shrinking enabled
+- Signed with the project's release key
+- Android 12 (API 31) and newer; target SDK 36
 
-### Чаты и видео
+### Changes in this fork
 
-- Исправили сброс разделённой панели ввода в комментариях каналов.
-- Скрыли список локальных копий под основным списком чатов. Сами копии остаются на устройстве.
-- Снег теперь проходит за видеокружками. Исправили случаи, когда вместо видео появлялся чёрный экран или воспроизведение зависало.
-- Сократили число фоновых проверок при прокрутке чатов и лишних перерисовок стекла, снега и подарков в профиле. Уменьшили расход памяти при обновлении списка чатов и поиске по недавним диалогам.
+- Rebranded the app to **null gram** (visible branding, launcher icons, splash screen and store icon)
+- Replaced the launcher, notification and badge artwork with the new silver paper-plane logo
+- Disabled all in-app update checks, update UI and update prompts
+- Kept the package ID `com.glassgram.messenger` and all existing functionality and layout unchanged
 
-[Все изменения с версии 1.20.1](https://github.com/shashachkaaa/Glassgram/compare/v1.20.1...v1.21.0)
+### Notes
+
+- Python plugins require Android 7.0 or newer on builds where they are enabled; this build's minimum supported Android version is set by the current Glasmio/Compose glass UI (API 31).
