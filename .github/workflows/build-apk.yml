@@ -270,6 +270,10 @@ jobs:
           APP_HASH: ${{ secrets.APP_HASH }}
           RELEASE_TAG: ${{ steps.release.outputs.tag }}
         run: |
+          if [ -z "$APP_ID" ] || [ -z "$APP_HASH" ]; then
+            echo "::error::APP_ID / APP_HASH repository secrets are not set; refusing to build an APK that cannot log in"
+            exit 1
+          fi
           chmod +x gradlew
           # A release knows its own version from its tag, which the app's update check compares
           VERSION_ARG=""

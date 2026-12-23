@@ -1,4 +1,4 @@
-## null gram 1.20.2 (Android 10)
+## null gram 1.20.3 (Android 10)
 
 Android 10 compatible build of **null gram**, based on Telegram 13.4.0. This is a separate build for devices that cannot install the Android 12+ build (null gram 1.21.0).
 
@@ -7,7 +7,8 @@ Android 10 compatible build of **null gram**, based on Telegram 13.4.0. This is 
 - Full production build: `arm64-v8a` and `armeabi-v7a`
 - R8 (full mode) with resource shrinking enabled
 - Signed with the project's release key
-- Android 7.0 (API 24) and newer, including Android 10 (API 29); target SDK 36
+- Android 6.0 (API 23) and newer, including Android 10 (API 29); target SDK 36
+- Built with the fork's own Telegram API credentials from the repository secrets
 
 ### Changes in this fork
 
